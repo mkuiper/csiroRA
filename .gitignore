@@ -1,0 +1,13 @@
+
+*.aac
+audio_recordings/*
+# Byte-compiled / optimized / DLL files
+.env
+*.m4a
+*.mp3
+*.ogg
+*.py.*
+__pycache__/
+*.py[cod]
+.venv/
+*.wav

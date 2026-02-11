@@ -1,0 +1,94 @@
+{
+  "Competitive Analysis": {
+    "description": "This crew specializes in conducting comprehensive competitive analysis for specific markets or industries.\nIt consists of a Competitor Researcher, Competitor Analyzer, Market Researcher, and Report Writer who collaborate to create a detailed competitive analysis report.",
+    "module": "competitive_analysis"
+  },
+  "Disease Mechanism Investigation": {
+    "description": "This crew specializes in investigating disease mechanisms for specific research topics.\nIt consists of a Literature Review Agent, Pathway Analysis Agent, Gene Annotation Agent, and Mechanism Outline Agent.\nThese agents collaborate to provide comprehensive insights into the biological mechanisms underlying diseases.\nThe final outputs include a literature review, pathway analysis, gene annotations, and a structured outline of the disease mechanisms in a markdown format.",
+    "module": "disease_mechanism_investigation"
+  },
+  "Experimental Design": {
+    "description": "This crew specializes in designing robust scientific experiments.\nIt consists of a methodology expert who develops and refines hypotheses and experimental approaches,\na statistical design specialist who ensures statistical validity and power, and a validation protocol\ndesigner who develops quality control measures and validation methods. The crew produces comprehensive\nexperimental protocols with clear hypotheses, controls, statistical power analysis, and validation methods.",
+    "module": "experimental_design"
+  },
+  "Expert Finder": {
+    "description": "The Expert Finder Crew specializes in identifying and profiling experts, members, and companies in a specified field. \nThis crew analyzes queries, retrieves and filters relevant data, enriches profiles, and presents a comprehensive report \non experts and dominant companies in the given technology area.",
+    "module": "expert_finder"
+  },
+  "Funding Finder": {
+    "description": "This crew specializes in identifying and analyzing funding opportunities for specific research topics.\nIt consists of a Funding Database Analyst, a Research-Funding Matcher, and a Compliance and Strategy Specialist who collaborate to find, evaluate, and strategize for relevant funding opportunities.\nThe final outputs provide structured data on funding opportunities, their alignment with the research topic, and application strategies in a Quarto-compatible markdown format.",
+    "module": "funding_finder"
+  },
+  "Gap Analysis": {
+    "description": "This crew specializes in identifying promising research gaps and novel scientific directions.\nIt consists of a research landscape analyst who maps the current research state, a gap analysis specialist who identifies\nunexplored areas, and a strategic research advisor who evaluates opportunities and recommends research directions.\nThe crew produces a comprehensive analysis of research gaps with supporting evidence, stakeholder analysis, and strategic recommendations.",
+    "module": "gap_analysis"
+  },
+  "Gene Association Analysis": {
+    "description": "This crew specializes in analyzing potential functional relationships between genes identified in genome association studies.\nIt employs a chain-of-thought approach to generate and evaluate hypotheses about gene associations, using protein\nfunction data, pathway information, and literature evidence to assess the plausibility of connections.",
+    "module": "gene_association_analysis"
+  },
+  "Heilmeyers Eye": {
+    "description": "This crew specializes in evaluating experimental plans using Heilmeier's Catechism.\nIt consists of various agents, each focusing on specific aspects of the catechism:\nReader, Objective Clarity, Current Practice Assessment, Novelty and Feasibility,\nRisk Assessment, Cost and Timeline, Evaluation Metrics, and a Coordinator.\nThese agents collaborate to provide a comprehensive review of the experimental plan,\nensuring it meets the rigorous standards set by Heilmeier's Catechism.\nThe final output is a detailed critique and evaluation of the experimental plan.",
+    "module": "heilmeyers_eye"
+  },
+  "Innovation Crew": {
+    "description": "This crew specializes in generating and evaluating innovative ideas around specific topics.\nIt consists of a trend analyst who researches current developments, an innovation strategist who generates novel concepts,\nand a feasibility assessor who evaluates and ranks ideas. The crew produces a structured list of the top 5 most promising\ninnovative ideas, complete with supporting research and practical implementation considerations.",
+    "module": "innovation_crew"
+  },
+  "Market Research": {
+    "description": "The Market Research Crew specializes in identifying and analyzing potential \nclients and market opportunities in specified research areas. The crew begins \nwith comprehensive background research to establish a strong foundation, then \nconducts detailed market analysis and client profiling. This approach ensures \nrecommendations are grounded in thorough understanding of the technology, \nindustry context, and market dynamics.",
+    "module": "market_research"
+  },
+  "Molecule Generation": {
+    "description": "This crew specializes in generating new molecules based on a given parent molecule and desired modifications.\nIt consists of a Prompt Engineer Agent and a Molecular Generator Agent.\nThese agents collaborate to craft effective prompts for molecular modifications and generate new child molecules.\nThe final output includes a set of prompts for molecule generation and a list of generated child molecules in SMILES format.\nThis crew's design is inspired by the work of Bhattacharya et al. (2024) on using large language models for molecular design.",
+    "module": "molecule_generation"
+  },
+  "Patent Search": {
+    "description": "This crew specializes in conducting comprehensive patent searches and analyses.\nIt consists of a patent searcher, a patent analyst, and a report writer who collaborate to identify, analyze, and document relevant patents and opportunities related to a given research topic.\nThe final outputs are provided as structured data and a comprehensive report for easy integration into research projects or decision-making processes.",
+    "module": "patent_search"
+  },
+  "Protein Design": {
+    "description": "This crew specializes in basic protein analysis and design for specific research topics.\nIt consists of a Literature Search Agent, a Sequence Analysis Agent, and a Structure Prediction Agent.\nThese agents collaborate to provide insights into protein structure and function.\nThe final outputs include a literature review, sequence analysis, and structural predictions in a markdown format.",
+    "module": "protein_design"
+  },
+  "Python Code Developers V1": {
+    "description": "This crew specializes in developing and executing Python code solutions.\nIt consists of a requirements analyst who defines the coding requirements,\na solution architect who designs the code structure, and a code developer who implements\nand tests the solution. The crew produces functional Python code along with\ndocumentation and testing procedures.",
+    "module": "python_code_developers_v1"
+  },
+  "Reseach Gap Analysis": {
+    "description": "This crew specializes in identifying promising research gaps and novel scientific directions.\nIt consists of a research landscape analyst who maps the current research state, a gap analysis specialist who identifies\nunexplored areas, and a strategic research advisor who evaluates opportunities and recommends research directions.\nThe crew produces a comprehensive analysis of research gaps with supporting evidence, stakeholder analysis, and strategic recommendations.",
+    "module": "reseach_gap_analysis"
+  },
+  "Risk Analysis": {
+    "description": "This crew specializes in conducting comprehensive risk analysis for specific research topics.\nIt consists of a Project Outline Analysis Agent, Risk Identification Agent, Risk Assessment Agent, \nRisk Mitigation Strategy Agent, and Risk Analysis Report Generator Agent.\nThese agents collaborate to analyze project components, identify potential risks, assess their impact and likelihood,\npropose mitigation strategies, and compile a comprehensive risk analysis report.\nThe final outputs include project analysis, identified risks, risk assessments, mitigation strategies, \nand a complete risk analysis report in markdown format.",
+    "module": "risk_analysis"
+  },
+  "Science Communications": {
+    "description": "This crew specializes in creating effective science communication content for diverse audiences.\nIt consists of a research analyst who gathers and validates scientific information, a communications\nstrategist who develops the content strategy, a science writer who creates engaging content, and\na content optimizer who adapts the content for different platforms and audiences.\nThe crew produces comprehensive, accurate, and engaging science communication materials with\nsupporting references and platform-specific variations.",
+    "module": "science_communications"
+  },
+  "Software Discovery": {
+    "description": "This crew specializes in discovering and analyzing software tools relevant to specific research topics.\nIt consists of a Software Researcher, a Software Analyzer, and a Report Writer who collaborate to identify,\nevaluate, and report on software tools that align with the given research topic and keywords.\nThe final output provides a comprehensive report on relevant software tools in a Quarto-compatible markdown format.",
+    "module": "software_discovery"
+  },
+  "Software Planning Crew": {
+    "description": "This crew specializes in planning and architecting software solutions for research problems.\nIt consists of a requirements analyst who defines the project scope, a solution architect who designs the system architecture,\na technology evaluator who researches and recommends technology stacks, and a development strategist who creates the implementation plan.\nThe crew produces a comprehensive software development blueprint that can be used by development teams or automated systems\nto implement the solution.",
+    "module": "software_planning_crew"
+  },
+  "Synthetic Chemistry": {
+    "description": "This crew specializes in designing and detailing chemical synthesis procedures.\nIt consists of a synthesis route designer, a reaction conditions specialist, and a laboratory equipment expert who collaborate to create viable synthesis pathways, specify reaction conditions, and list necessary equipment and reagents.\nThe final outputs are provided as structured data for easy integration into laboratory protocols or research proposals.",
+    "module": "synthetic_chemistry"
+  },
+  "Synthetic Chemistry2": {
+    "description": "This crew specializes in designing and detailing chemical synthesis procedures.\nIt consists of a synthesis route designer who plans synthetic pathways,\na reaction conditions specialist who optimizes conditions and requirements, and\na laboratory equipment expert who specifies necessary equipment and safety measures.\nThe crew produces detailed synthesis protocols with step-by-step procedures,\noptimized conditions, and comprehensive equipment/reagent lists.",
+    "module": "synthetic_chemistry2"
+  },
+  "Topic Overview": {
+    "description": "This crew specializes in creating comprehensive topic overviews.\nIt consists of a literature reviewer, a content writer, and a bibliography compiler who collaborate to research, synthesize, and document information on a given topic.\nThe final outputs are provided as structured data for easy integration into reports or presentations.",
+    "module": "topic_overview"
+  },
+  "Topic Overview N1": {
+    "description": "This crew specializes in creating comprehensive topic overviews with verified references.\nIt consists of a research gatherer who collects verified sources, a content synthesizer who creates the overview,\nand a reference curator who organizes and verifies the bibliography. All references are guaranteed to exist\nand be accessible through provided links.",
+    "module": "topic_overview_n1"
+  }
+}
